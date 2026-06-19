@@ -16,15 +16,6 @@
 - PyTorch
 - Git & GitHub
 
-## Projects
-🚀 CodeRoom - Real-Time Collaborative Code Editor
-
-🚀 TaskFlow - Project Management & Kanban Tool
-
-🚀 Hand Gesture Controlled Drone using OpenCV
-
-🚀 NewsAI - Personalized News Aggregator with ML
-
 ## Connect With Me
 📧 monalikasinghrajput@gmail.com
 
